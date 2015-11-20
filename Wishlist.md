@@ -8,3 +8,7 @@ Here are a few ideas on where things can be improved:
 
 # App Ideas
 * [29 Oct 2015 5:15pm] Timetable App for Students.
+
+# Other Ideas
+- Hackathons
+- Seminars on a certain extra work a fellow has done
